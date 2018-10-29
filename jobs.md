@@ -1,0 +1,16 @@
+***
+* https://docs.gitlab.com/ee/ci/yaml/README.html#jobs
+***
+# Reserved Keywords
+Each job must have a unique name, but there are a few reserved keywords that cannot be used as job names:
+
+1. image
+1. services
+1. stages
+1. types
+1. before_script
+1. after_script
+1. variables
+1. cache
+
+***
