@@ -14,3 +14,7 @@ Each job must have a unique name, but there are a few reserved keywords that can
 1. cache
 
 ***
+A job is defined by a list of parameters that define the job behavior: 
+
+![](https://i.imgur.com/ys55Jy7.png)
+***
