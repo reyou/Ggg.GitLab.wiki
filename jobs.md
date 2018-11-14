@@ -18,3 +18,6 @@ A job is defined by a list of parameters that define the job behavior:
 
 ![](https://i.imgur.com/ys55Jy7.png)
 ***
+### Skipping jobs
+If your commit message contains `[ci skip]` or `[skip ci]`, using any capitalization, the commit will be created but the pipeline will be **skipped**.
+
