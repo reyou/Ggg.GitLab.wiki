@@ -21,3 +21,7 @@ A job is defined by a list of parameters that define the job behavior:
 ### Skipping jobs
 If your commit message contains `[ci skip]` or `[skip ci]`, using any capitalization, the commit will be created but the pipeline will be **skipped**.
 
+### only and except 
+Url:	https://docs.gitlab.com/ee/ci/yaml/README.html#only-and-except-simplified
+
+![](https://i.imgur.com/MjFwbfD.png)
